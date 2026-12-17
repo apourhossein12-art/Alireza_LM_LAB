@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07080f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Alireza Yazdi LM</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="orb"></div>
+  <div class="ttl"><b>Alireza Yazdi LM</b><small id="mode">موتور داخلی</small></div>
+  <button id="new" aria-label="گفتگوی تازه">＋</button>
+  <button id="gear" aria-label="تنظیمات">⚙︎</button>
+</header>
+<main id="log"></main>
+<footer>
+  <div id="chips"></div>
+  <form id="form" class="rim">
+    <textarea id="inp" rows="1" placeholder="پیامت را بنویس…"></textarea>
+    <button id="send" aria-label="ارسال">↑</button>
+  </form>
+</footer>
+<dialog id="dlg">
+  <h3>تنظیمات</h3>
+  <h4>حافظه تجربه — <span id="count"></span></h4>
+  <div class="row"><button id="exp">پشتیبان</button><label class="btn">بازگردانی<input id="imp" type="file" accept=".json" hidden></label><button id="wipe">پاک کردن</button></div>
+  <h4>مدل بزرگ (اختیاری)</h4>
+  <p>هر سرویس سازگار با OpenAI. وقتی موتور داخلی جواب را نداند، پیامت به این آدرس فرستاده می‌شود. کلید فقط در همین مرورگر می‌ماند؛ آن را در گیتهاب ننویس.</p>
+  <label>آدرس<input id="url" dir="ltr" placeholder="https://…/v1"></label>
+  <label>کلید<input id="key" dir="ltr" type="password" autocomplete="off"></label>
+  <label>نام مدل<input id="model" dir="ltr"></label>
+  <div class="row"><button id="ok" class="pri">ذخیره</button><button id="close">بستن</button></div>
+</dialog>
+<script src="knowledge.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
